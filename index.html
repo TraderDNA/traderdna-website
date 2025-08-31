@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TraderDNA - Scientific trading psychology assessment. Discover your trading personality and find strategies that match your psychological profile.">
+    <meta name="keywords" content="trading psychology, trader assessment, trading personality test, trading strategy">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="TraderDNA - Decode Your Trading Psychology">
+    <meta property="og:description" content="Scientific assessment matching traders to compatible strategies. Based on PhD behavioral research.">
+    <meta property="og:url" content="https://traderdna.io">
+    <meta property="og:type" content="website">
+    
+    <title>TraderDNA™ - Scientific Trading Psychology Assessment</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1a1a2e;
+            --secondary: #16213e;
+            --accent: #e94560;
+            --gold: #f7b731;
+            --text: #eee;
+            --muted: #8892b0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: var(--primary);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            padding: 20px;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(233, 69, 96, 0.1);
+            border: 1px solid var(--accent);
+            color: var(--accent);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: clamp(40px, 8vw, 72px);
+            font-weight: 800;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #fff 0%, var(--gold) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1.2;
+        }
+
+        .subtitle {
+            font-size: clamp(18px, 3vw, 24px);
+            color: var(--muted);
+            margin-bottom: 40px;
+            font-weight: 300;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-container {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 60px;
+        }
+
+        .cta-primary {
+            background: linear-gradient(135deg, var(--accent) 0%, #c44569 100%);
+            color: white;
+            padding: 18px 40px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 10px 30px rgba(233, 69, 96, 0.3);
+            display: inline-block;
+        }
+
+        .cta-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 40px rgba(233, 69, 96, 0.4);
+        }
+
+        .email-form {
+            max-width: 500px;
+            margin: 0 auto 60px;
+        }
+
+        .email-input-group {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .email-input {
+            flex: 1;
+            min-width: 250px;
+            padding: 15px 20px;
+            border: 2px solid rgba(255,255,255,0.1);
+            background: rgba(255,255,255,0.05);
+            border-radius: 8px;
+            color: white;
+            font-size: 16px;
+        }
+
+        .email-input::placeholder {
+            color: var(--muted);
+        }
+
+        .email-input:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 30px;
+            max-width: 600px;
+            margin: 60px auto;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--gold);
+        }
+
+        .stat-label {
+            color: var(--muted);
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            margin-top: 40px;
+        }
+
+        .social-link {
+            color: var(--muted);
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .social-link:hover {
+            color: var(--gold);
+        }
+
+        .coming-soon {
+            background: rgba(247, 183, 49, 0.1);
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 40px auto;
+            max-width: 600px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .email-input-group {
+                flex-direction: column;
+            }
+            
+            .email-input {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="hero-content">
+            <div class="badge">Based on PhD Behavioral Science Research</div>
+            
+            <h1>Decode Your Trading DNA</h1>
+            
+            <p class="subtitle">
+                95% of traders fail using strategies that don't match their psychology. 
+                Discover your true trading personality through our scientific assessment.
+            </p>
+            
+            <div class="coming-soon">
+                <h3 style="margin-bottom: 10px;">🚀 Beta Testing Now Open</h3>
+                <p>Be among the first to try our scientifically-validated trading psychology assessment. Limited early access available.</p>
+            </div>
+            
+            <div class="email-form">
+                <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                    <div class="email-input-group">
+                        <input 
+                            type="email" 
+                            name="email" 
+                            class="email-input" 
+                            placeholder="Enter your email" 
+                            required
+                        >
+                        <button type="submit" class="cta-primary">
+                            Get Early Access
+                        </button>
+                    </div>
+                </form>
+            </div>
+            
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-number">10</div>
+                    <div class="stat-label">Dimensions</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">36</div>
+                    <div class="stat-label">Questions</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">15</div>
+                    <div class="stat-label">Minutes</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">6</div>
+                    <div class="stat-label">Profiles</div>
+                </div>
+            </div>
+            
+            <div class="social-links">
+                <a href="https://twitter.com/TraderDNAio" class="social-link">Twitter</a>
+                <a href="https://www.linkedin.com/company/traderdna" class="social-link">LinkedIn</a>
+                <a href="https://www.youtube.com/@TraderDNAio" class="social-link">YouTube</a>
+                <a href="https://instagram.com/traderdna.io" class="social-link">Instagram</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <p>© 2025 TraderDNA™. All rights reserved. | Not investment advice.</p>
+        <p style="margin-top: 10px; font-size: 12px;">
+            TraderDNA is a psychological assessment tool for educational purposes. 
+            Results should not be considered financial advice.
+        </p>
+    </div>
+
+    <!-- Basic Analytics - Replace with your Google Analytics or Plausible -->
+    <script>
+        // Add your analytics code here
+    </script>
+</body>
+</html>
